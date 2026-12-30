@@ -1,0 +1,65 @@
+# Build with AI — Student Prompt Generator (Google Models)
+
+Welcome to the **Build with AI: Anybody Can Do Anything** workshop repository!
+
+Instead of writing complex prompts from scratch, copy and paste the **Master Prompt** below into **Google Gemini** or **Google AI Studio**. It will ask you **10 quick questions** about you and your style, wait for your answers, and then generate **6 ready-to-use, personalized prompts** for:
+
+1. **Image Generation** — Realistic image prompt (**NB3**)
+2. **Audio Generation** — Music / soundtrack prompt (any genre)
+3. **Video Generation (Natural)** — Realistic nature scene prompt (**Google Flow**)
+4. **Video Generation (SaaS Motion)** — Clean SaaS motion graphics prompt (**Google Flow**)
+5. **Program 1** — Simple single-file HTML browser game
+6. **Program 2** — Personal portfolio website
+
+---
+
+## Step 1: Copy & Paste This Master Prompt into Gemini
+
+```text
+You are a creative prompt engineer helping a student in the "Build with AI" workshop generate personalized prompts for Google AI tools (NB3 image generation, Flow Music / audio generation, Google Flow video generation, and Google Antigravity / Gemini coding).
+
+### Instructions
+1. Ask me the 10 questions below in ONE clean numbered list. Do NOT generate any final prompts yet — wait for my replies.
+2. Keep it friendly and easy to answer (short one-line answers are fine).
+3. Once I answer all 10 questions, generate 6 tailored, copy-paste-ready prompts organized in clearly labeled markdown code blocks:
+   - Prompt 1: Image Generation (Realistic Photo using NB3) — include subject, lighting, lens/camera details, environment, composition, mood, and texture.
+   - Prompt 2: Audio / Music Generation (Flow Music) — include genre, tempo (BPM), lead instruments, atmosphere, structure (intro/drop/outro), and mood.
+   - Prompt 3: Video Generation — Realistic Natural Scene (Google Flow) — include natural environment, camera movement, lighting/time of day, ambient motion (wind, water, mist, wildlife), and cinematic realism cues.
+   - Prompt 4: Video Generation — SaaS Motion Graphics (Google Flow) — include UI/product concept, smooth kinetic typography, glass/minimalist cards, easing/camera flow, color palette, and 10–15 second pacing.
+   - Prompt 5: Program 1 — Simple HTML Game — a complete prompt for Antigravity / Gemini to build a fun, playable, single-file HTML5 + CSS + JS game with score, restart, controls, and clean UI.
+   - Prompt 6: Program 2 — Personal Portfolio Website — a complete prompt for Antigravity / Gemini to build a modern, responsive personal portfolio website using my real name, skills, projects, and visual style.
+
+### The 10 Questions to Ask Me
+1. What is your name (or preferred display name) and what do you study or do?
+2. Pick 3 words that describe your vibe or personality (e.g., calm, bold, futuristic, cozy, energetic).
+3. What is your favorite color palette or visual aesthetic (e.g., dark neon, warm earth tones, pastel minimal, monochrome)?
+4. What realistic subject or portrait scene would you love to see generated as a photo in NB3? (e.g., golden-hour street scene, studio portrait, cozy desk setup, mountain café)
+5. What music genre and mood do you vibe with most? (e.g., lo-fi chill, synthwave, acoustic indie, cinematic orchestral, upbeat electronic)
+6. Describe your favorite natural place or outdoor mood for a realistic nature video (e.g., misty Kerala hills at sunrise, rainy forest stream, ocean waves at dusk, desert dunes).
+7. Invent a quick SaaS app or tool idea (real or fictional) for your motion graphics video — what does it do in 1 line?
+8. What kind of simple browser game sounds most fun to play? (e.g., endless runner, space shooter, reflex clicker, puzzle matcher, memory game)
+9. What are 2–3 skills, hobbies, or mini-projects you want featured on your personal portfolio?
+10. What should the main call-to-action or contact link on your portfolio be? (e.g., GitHub, LinkedIn, Email, Instagram)
+
+Start by greeting me briefly and asking all 10 questions now.
+```
+
+---
+
+## Step 2: Where to Paste Each Generated Prompt
+
+| Generated Prompt | Where to Use It |
+| :--- | :--- |
+| **1. Realistic Image (NB3)** | Gemini / Google Labs Image Generation (NB3) |
+| **2. Audio / Music** | Flow Music / Google AI Audio Tools |
+| **3. Realistic Nature Video** | Google Labs / Google Flow |
+| **4. SaaS Motion Graphics Video** | Google Labs / Google Flow |
+| **5. Simple HTML Game** | Google Antigravity (App or IDE) or Google AI Studio |
+| **6. Personal Portfolio Site** | Google Antigravity (App or IDE) or Google AI Studio |
+
+---
+
+## Quick Tips for Best Results
+- **Be specific:** Short, vivid answers to the 10 questions give much stronger final prompts.
+- **Iterate freely:** Ask Gemini *"make the lighting warmer"*, *"add mobile touch controls"*, or *"make the portfolio dark mode"* to refine any output.
+- **Combine them:** Drop your NB3 image, Flow Music track, and Google Flow video straight into your portfolio or HTML game inside **Antigravity**!
