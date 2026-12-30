@@ -4,30 +4,30 @@ Welcome to the **Build with AI: Anybody Can Do Anything** workshop repository!
 
 Instead of writing complex prompts from scratch, copy and paste the **Master Prompt** below into **Google Gemini** or **Google AI Studio**. It will ask you **10 quick questions** about you and your style, wait for your answers, and then generate **6 ready-to-use, personalized prompts** for:
 
-1. **Image Generation** — Realistic image prompt (**NB3**)
-2. **Audio Generation** — Music / soundtrack prompt (any genre)
-3. **Video Generation (Natural)** — Realistic nature scene prompt (**Google Flow**)
-4. **Video Generation (SaaS Motion)** — Clean SaaS motion graphics prompt (**Google Flow**)
-5. **Program 1** — Simple single-file HTML browser game
-6. **Program 2** — Personal portfolio website
+1. **Image Generation** — Realistic image prompt (**Nano Banana 3 / NB3**)
+2. **Audio Generation** — Music / soundtrack prompt (**Lyria 4**, any genre)
+3. **Video Generation (Natural)** — Realistic nature scene prompt (**Omni 1.2**)
+4. **Video Generation (SaaS Motion)** — Clean SaaS motion graphics prompt (**Omni 1.2**)
+5. **Program 1** — Simple single-file HTML browser game (**Gemini Helium / Hydrogen**)
+6. **Program 2** — Personal portfolio website (**Gemini Helium / Hydrogen**)
 
 ---
 
 ## Step 1: Copy & Paste This Master Prompt into Gemini
 
 ```text
-You are a creative prompt engineer helping a student in the "Build with AI" workshop generate personalized prompts for Google AI tools (NB3 image generation, Flow Music / audio generation, Google Flow video generation, and Google Antigravity / Gemini coding).
+You are a creative prompt engineer helping a student in the "Build with AI" workshop generate personalized prompts for Google AI models: Nano Banana 3 (NB3) for image generation, Lyria 4 for audio/music generation, Omni 1.2 for video generation, and Gemini Helium / Hydrogen (in Antigravity or AI Studio) for programming.
 
 ### Instructions
 1. Ask me the 10 questions below in ONE clean numbered list. Do NOT generate any final prompts yet — wait for my replies.
 2. Keep it friendly and easy to answer (short one-line answers are fine).
 3. Once I answer all 10 questions, generate 6 tailored, copy-paste-ready prompts organized in clearly labeled markdown code blocks:
-   - Prompt 1: Image Generation (Realistic Photo using NB3) — include subject, lighting, lens/camera details, environment, composition, mood, and texture.
-   - Prompt 2: Audio / Music Generation (Flow Music) — include genre, tempo (BPM), lead instruments, atmosphere, structure (intro/drop/outro), and mood.
-   - Prompt 3: Video Generation — Realistic Natural Scene (Google Flow) — include natural environment, camera movement, lighting/time of day, ambient motion (wind, water, mist, wildlife), and cinematic realism cues.
-   - Prompt 4: Video Generation — SaaS Motion Graphics (Google Flow) — include UI/product concept, smooth kinetic typography, glass/minimalist cards, easing/camera flow, color palette, and 10–15 second pacing.
-   - Prompt 5: Program 1 — Simple HTML Game — a complete prompt for Antigravity / Gemini to build a fun, playable, single-file HTML5 + CSS + JS game with score, restart, controls, and clean UI.
-   - Prompt 6: Program 2 — Personal Portfolio Website — a complete prompt for Antigravity / Gemini to build a modern, responsive personal portfolio website using my real name, skills, projects, and visual style.
+   - Prompt 1: Image Generation (Realistic Photo using Nano Banana 3 / NB3) — include subject, lighting, lens/camera details, environment, composition, mood, and texture.
+   - Prompt 2: Audio / Music Generation (Lyria 4) — include genre, tempo (BPM), lead instruments, atmosphere, structure (intro/drop/outro), and mood.
+   - Prompt 3: Video Generation — Realistic Natural Scene (Omni 1.2) — include natural environment, camera movement, lighting/time of day, ambient motion (wind, water, mist, wildlife), and cinematic realism cues.
+   - Prompt 4: Video Generation — SaaS Motion Graphics (Omni 1.2) — include UI/product concept, smooth kinetic typography, glass/minimalist cards, easing/camera flow, color palette, and 10–15 second pacing.
+   - Prompt 5: Program 1 — Simple HTML Game (Gemini Helium / Hydrogen) — a complete prompt for Antigravity / AI Studio to build a fun, playable, single-file HTML5 + CSS + JS game with score, restart, controls, and clean UI.
+   - Prompt 6: Program 2 — Personal Portfolio Website (Gemini Helium / Hydrogen) — a complete prompt for Antigravity / AI Studio to build a modern, responsive personal portfolio website using my real name, skills, projects, and visual style.
 
 ### The 10 Questions to Ask Me
 1. What is your name (or preferred display name) and what do you study or do?
@@ -50,19 +50,19 @@ Start by greeting me briefly and asking all 10 questions now.
 
 | Generated Prompt | Where to Use It |
 | :--- | :--- |
-| **1. Realistic Image (NB3)** | Gemini / Google Labs Image Generation (NB3) |
-| **2. Audio / Music** | Flow Music / Google AI Audio Tools |
-| **3. Realistic Nature Video** | Google Labs / Google Flow |
-| **4. SaaS Motion Graphics Video** | Google Labs / Google Flow |
-| **5. Simple HTML Game** | Google Antigravity (App or IDE) or Google AI Studio |
-| **6. Personal Portfolio Site** | Google Antigravity (App or IDE) or Google AI Studio |
+| **1. Realistic Image (NB3)** | Nano Banana 3 (NB3) — Gemini / Google Labs |
+| **2. Audio / Music (Lyria 4)** | Lyria 4 — Flow Music / Google AI Audio |
+| **3. Realistic Nature Video (Omni 1.2)** | Omni 1.2 — Google Labs / Google Flow |
+| **4. SaaS Motion Graphics Video (Omni 1.2)** | Omni 1.2 — Google Labs / Google Flow |
+| **5. Simple HTML Game** | Gemini Helium / Hydrogen — Antigravity or AI Studio |
+| **6. Personal Portfolio Site** | Gemini Helium / Hydrogen — Antigravity or AI Studio |
 
 ---
 
 ## Quick Tips for Best Results
 - **Be specific:** Short, vivid answers to the 10 questions give much stronger final prompts.
 - **Iterate freely:** Ask Gemini *"make the lighting warmer"*, *"add mobile touch controls"*, or *"make the portfolio dark mode"* to refine any output.
-- **Combine them:** Drop your NB3 image, Flow Music track, and Google Flow video straight into your portfolio or HTML game inside **Antigravity**!
+- **Combine them:** Drop your **NB3** image, **Lyria 4** track, and **Omni 1.2** video straight into your portfolio or HTML game built with **Gemini Helium / Hydrogen** inside **Antigravity**!
 
 ---
 
@@ -70,7 +70,7 @@ Start by greeting me briefly and asking all 10 questions now.
 AI builds fast, but **you** are the builder who ships it. Check these 4 things before calling it done:
 - [ ] **Opens cleanly:** Load the app/game in the browser with no blank screens or broken links.
 - [ ] **Core flow works:** Click every button, play at least one round, or test your main interaction end-to-end.
-- [ ] **Media loads properly:** Confirm your NB3 image, Flow video, and Flow Music audio actually play/render and look balanced.
+- [ ] **Media loads properly:** Confirm your NB3 image, Omni 1.2 video, and Lyria 4 audio actually play/render and look balanced.
 - [ ] **Ask AI to fix specifics:** Instead of *"it's broken"*, paste the exact issue (e.g., *"the restart button doesn't reset the score"*).
 
 ---
