@@ -63,3 +63,20 @@ Start by greeting me briefly and asking all 10 questions now.
 - **Be specific:** Short, vivid answers to the 10 questions give much stronger final prompts.
 - **Iterate freely:** Ask Gemini *"make the lighting warmer"*, *"add mobile touch controls"*, or *"make the portfolio dark mode"* to refine any output.
 - **Combine them:** Drop your NB3 image, Flow Music track, and Google Flow video straight into your portfolio or HTML game inside **Antigravity**!
+
+---
+
+## Verify & Fix Checklist (Before You Demo)
+AI builds fast, but **you** are the builder who ships it. Check these 4 things before calling it done:
+- [ ] **Opens cleanly:** Load the app/game in the browser with no blank screens or broken links.
+- [ ] **Core flow works:** Click every button, play at least one round, or test your main interaction end-to-end.
+- [ ] **Media loads properly:** Confirm your NB3 image, Flow video, and Flow Music audio actually play/render and look balanced.
+- [ ] **Ask AI to fix specifics:** Instead of *"it's broken"*, paste the exact issue (e.g., *"the restart button doesn't reset the score"*).
+
+---
+
+## Deploy in 60 Seconds (Keep Building After Today)
+1. **Push to GitHub:** Create a new repo and upload your project folder (or ask Antigravity to push it via GitHub CLI).
+2. **Connect Vercel or Netlify:** Sign in with GitHub at [vercel.com](https://vercel.com) or [netlify.com](https://app.netlify.com), pick your repo, and click **Deploy**.
+3. **Share your live link:** You now have a real HTTPS URL for your portfolio, game, or startup prototype!
+
