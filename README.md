@@ -80,3 +80,21 @@ AI builds fast, but **you** are the builder who ships it. Check these 4 things b
 2. **Connect Vercel or Netlify:** Sign in with GitHub at [vercel.com](https://vercel.com) or [netlify.com](https://app.netlify.com), pick your repo, and click **Deploy**.
 3. **Share your live link:** You now have a real HTTPS URL for your portfolio, game, or startup prototype!
 
+---
+
+## Vague Prompt vs. Good Prompt
+
+The difference between an average AI result and a stunning one is **specificity** — naming the exact techniques, lighting, mood, and quality bar you want instead of leaving the model to guess.
+
+**Vague Prompt**
+> *"Make my 3D game look realistic and better."*
+
+**Good Prompt**
+> *"Upgrade this 3D game's visuals to photorealistic quality by applying procedural noise for natural surface imperfections, normal mapping for fine bumps and cracks without extra geometry, and roughness maps to distinguish shiny and matte materials. Deepen the geometry using ambient occlusion in corners and crevices, and ground objects with soft directional shadows. Bring translucent materials to life with subsurface scattering, enhance flat water surfaces using planar reflections and animated water caustics, and define silhouettes with fresnel rim lighting. Finally, tie the scene together atmospherically with volumetric fog, emissive bloom on bright light sources, and ACES filmic tone mapping for cinematic contrast and smooth highlights."*
+
+**Why it works:**
+- Names concrete techniques (*normal mapping*, *roughness maps*, *ambient occlusion*, *Fresnel rim*, *ACES tone mapping*) instead of vague adjectives (*"better"*, *"realistic"*).
+- Tells the model **why** each piece is there (e.g., *ground objects*, *define silhouettes*, *cinematic contrast*).
+- Gives the AI a clear visual target it can implement and verify step by step.
+
+
