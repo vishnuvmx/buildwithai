@@ -64,6 +64,15 @@ Start by greeting me briefly and asking all 10 questions now.
 - **Iterate freely:** Ask Gemini *"make the lighting warmer"*, *"add mobile touch controls"*, or *"make the portfolio dark mode"* to refine any output.
 - **Combine them:** Drop your **NB3** image, **Lyria 4** track, and **Omni 1.2** video straight into your portfolio or HTML game built with **Gemini Helium / Hydrogen** inside **Antigravity**!
 
+<details>
+<summary><strong>🎮 Demo built with Google AI Studio (Click to reveal)</strong></summary>
+
+Here's a live example built using **Google AI Studio**:
+
+👉 **[Launch Neon Drift](https://neon-drift-8879.ai.studio/)**
+
+</details>
+
 ---
 
 ## Verify & Fix Checklist (Before You Demo)
